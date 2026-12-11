@@ -9,8 +9,7 @@ const result = {};
 
 for (const item of data) {
   const type = typeof item;
-  if (type in result) result[type]++;
-  else result[type] = 1;
+  result[type] = (result[type] || 0) + 1;
 }
 
 console.dir(result);
